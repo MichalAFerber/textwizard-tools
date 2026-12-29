@@ -2,7 +2,7 @@
 
 The browser-local text & code tools behind [textwizard.us](https://textwizard.us) — free,
 MIT-licensed, and dependency-free. Every tool runs entirely in the browser: no uploads,
-no accounts, no tracking.
+no accounts, no tracking. **Class A** (DS §10): open source under the MIT License.
 
 ## Layout
 
